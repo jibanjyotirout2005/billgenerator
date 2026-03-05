@@ -1,0 +1,89 @@
+@import url("https://fonts.googleapis.com/css2?family=Inknut+Antiqua:wght@300;400;500;600;700;800;900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+.hotel_bill {
+  background-image: linear-gradient(
+      to right,
+      rgba(0, 0, 0, 0.351),
+      rgba(0, 0, 0, 0.378)
+    ),
+    url("../IMAGE/pexels-pixabay-237371\ 1.png");
+  min-height: 100dvh;
+  background-size: cover;
+}
+.hotel_bill h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #00ff1a;
+  font-family: "Inknut Antiqua", serif;
+}
+.conformation-div p {
+  margin-bottom: 0%;
+}
+.hotel_bill .booking-div,
+.conformation-div {
+  background-color: #ffffffa3;
+  border-radius: 10px;
+  font-family: "Inter", sans-serif;
+}
+.hotel_bill .booking-div input,
+select {
+  width: 45%;
+  height: 30px;
+  background-color: #dbd5d3;
+  border-radius: 10px;
+  border: 2px solid #000000;
+  padding: 0% 3%;
+}
+.hotel_bill .booking-div h2 {
+  font-size: 2rem;
+  font-weight: 700;
+}
+.hotel_bill .conformation-div h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #4d00b8;
+}
+.hotel_bill .booking-div label,
+.hotel_bill .conformation-div p {
+  font-weight: 600;
+  color: #000000;
+  font-size: 1rem;
+}
+.hotel_bill .conformation-div .id-div{
+width: 55%;
+}
+.hotel_bill .booking-div button{
+  /* width: 20%; */
+  height: 30px;
+  background-color: #c81717;
+  border-radius: 10px;
+  border: 2px solid #000000;
+  color: #FFFFFF;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+@media screen and (max-width: 600px) {
+  
+  .hotel_bill h1 {
+    font-size: 1.8rem;
+  }
+  .hotel_bill .booking-div h2 {
+    font-size: 1.6rem;
+  }
+  .hotel_bill .conformation-div h2 {
+    font-size: 1.6rem;
+  }
+  .hotel_bill .booking-div label,
+  .hotel_bill .conformation-div p {
+    font-size: 0.9rem;
+  }
+   
+  .hotel_bill .booking-div input,
+  select {
+    width: 59%;
+    height: 27px;
+  }
+  .hotel_bill .conformation-div .id-div{
+width: 50%;
+}
+}

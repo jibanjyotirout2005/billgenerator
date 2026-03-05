@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HOTEL BILL GENERATOR</title>
+  <link rel="stylesheet" href="./Assets/CSS/style.css" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+  <section class="hotel_bill">
+    <div class="container py-sm-0 py-2">
+      <div class="d-flex align-items-center justify-content-center pt-sm-5">
+        <h1 class="pt-sm-5">Hotel Bill Generator</h1>
+      </div>
+      <div class="row d-flex align-items-start justify-content-between mt-4 mt-sm-5 px-3 gap-2">
+        <div class="booking-div col-sm-5 d-flex flex-column gap-2 p-4">
+          <h2 class="pt-1 pb-2">Book Your Room!</h2>
+          <div class="d-flex align-items-center justify-content-between">
+            <label for="Name">Name</label>
+            <input type="text" id="name" />
+          </div>
+          <div class="d-flex align-items-center justify-content-between">
+            <label for="mobile">Mobile number</label>
+            <input type="number" id="mobile_no" />
+          </div>
+          <div class="d-flex align-items-center justify-content-between">
+            <label for="Age">Age</label>
+            <input type="number" id="age" />
+          </div>
+          <div class="d-flex align-items-center justify-content-between">
+            <label for="Address">Address</label>
+            <input type="text" id="address" />
+          </div>
+          <div class="d-flex align-items-center justify-content-between">
+            <label for="Gender">Gender</label>
+            <select name="" id="gender">
+              <option value="">---Selected---</option>
+              <option value="MALE">MALE</option>
+              <option value="FEMALE">FEMALE</option>
+              <option value="OTHERS">OTHERS</option>
+            </select>
+          </div>
+          <div class="d-flex align-items-center justify-content-between">
+            <label for="Room">Room Type</label>
+            <select name="" id="room_type">
+              <option value="">---Selected---</option>
+              <option value="STANDARD">STANDARD</option>
+              <option value="SUITS">SUITS</option>
+              <option value="PREMIUM">PREMIUM</option>
+            </select>
+          </div>
+          <div class="d-flex align-items-center justify-content-between">
+            <label for="days">No. of days</label>
+            <input type="number" id="days" />
+          </div>
+          <div class="d-flex justify-content-center mt-3">
+            <button onclick="submit()">Submit</button>
+          </div>
+        </div>
+        <div class="conformation-div col-sm-5 d-flex flex-column gap-3 p-4 position-relative" id="print_div">
+          <h2 class="pt-1 pb-2">Booking Confirmation!</h2>
+          <div class="d-flex align-items-center justify-content-between">
+            <p>Guest Name:-</p>
+            <div class="id-div">
+              <p id="show_name"></p>
+            </div>
+          </div>
+          <div class="d-flex align-items-center justify-content-between">
+            <p>Contact No:-</p>
+            <div class="id-div">
+              <p id="show_mobile_no"></p>
+            </div>
+          </div>
+          <div class="d-flex align-items-center justify-content-between">
+            <p>Age:-</p>
+            <div class="id-div">
+              <p id="show_age"></p>
+            </div>
+          </div>
+          <div class="d-flex align-items-center justify-content-between">
+            <p>Room Type:-</p>
+            <div class="id-div">
+              <p id="show_room_type"></p>
+            </div>
+          </div>
+          <div class="d-flex align-items-center justify-content-between">
+            <p>No. of Days:-</p>
+            <div class="id-div">
+              <p id="show_days"></p>
+            </div>
+          </div>
+          <div class="d-flex align-items-center justify-content-between">
+            <p>Booking Amount:-</p>
+            <div class="id-div">
+              <p id="show_booking_amount"></p>
+            </div>
+          </div>
+          <div class="d-flex align-items-center justify-content-between">
+            <p>GST:-</p>
+            <div class="id-div">
+              <p>18%</p>
+            </div>
+          </div>
+          <div class="d-flex align-items-center justify-content-between">
+            <p>Total Amount:-</p>
+            <div class="id-div">
+              <p id="show_total_amount"></p>
+            </div>
+          </div>
+          <i class="fa-solid fa-print position-absolute" style="top: 3%; right: 5%" onclick="printcontent()"></i>
+        </div>
+      </div>
+    </div>
+  </section>
+  <script src="./Assets/JS/style.js"></script>
+</body>
+
+</html>
+
+<!-- <div class="d-flex align-items-center gap-5">
+              <div class="d-flex flex-column gap-3">
+                <p>Guest Name:-</p>
+                <p>Contact No:-</p>
+                <p>Age:-</p>
+                <p>Room Type:-</p>
+                <p>No. of Days:-</p>
+                <p>Booking Amount:-</p>
+                <p>GST:-</p>
+                <p>Total Amount:-</p>
+              </div>
+              <div class="d-flex flex-column gap-3">
+                <p id="show_name"></p>
+                <p id="show_mobile_no"></p>
+                <p id="show_age"></p>
+                <p id="show_room_type"></p>
+                <p id="show_days"></p>
+                <p id="show_booking_amount"></p>
+                <p>18%</p>
+                <p id="show_total_amount"></p>
+              </div>
+            </div> -->
